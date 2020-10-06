@@ -3,11 +3,10 @@ BrainScape is an online repository of flashcards that users can make and publicl
 1. Hosting on Heroku (10/13/2020)
 
 2. New account creation, login, and guest/demo login (10/15/2020, 2 days)
-Users can sign up, sign in, log out
-Users can sign up for the free or paid service
-Paid service users can access additional features
-Users can use a demo login to try the site
-Users can't use certain features without logging in (creating flashcards, studying flashcards)
+* Users can sign up, sign in, log out
+* Users can sign up for the free or paid service
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating flashcards, studying flashcards)
 
 3. Flashcards (10/17/2018, 2 days)
 Logged in users can create flashcards
