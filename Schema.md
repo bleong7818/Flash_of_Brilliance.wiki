@@ -38,3 +38,14 @@
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 | sample_cards | string    | not null              |
+
+# Flashcards
+
+| column_name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary_key |
+| deck_id     | integer   | not null, foreign_key |
+| front_side  | text      | not null              |
+| back_side   | text      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
