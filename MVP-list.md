@@ -9,20 +9,24 @@ BrainScape is an online repository of flashcards that users can make and publicl
 * Users can't use certain features without logging in (creating flashcards, studying flashcards)
 
 3. Flashcards (10/17/2018, 2 days)
-Logged in users can create flashcards
-Users can search flashcards and find lists of them
-Users can see other users who are using lists of flashcards
-Logged in users can study flashcards
+* Logged in users can create, read, update, and delete flashcards
+* Logged in users can create, read, update, and delete flashcard decks
+* Users can search flashcard subjects and find decks of flashcards
+* Users can see other users who are using lists of flashcards
+* Logged in users can study flashcards
 
-4. Dashboard and Profile (10/18/2020, 1 day)
-Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
+4. Studying Flashcards (10/19/2018, 2 days)
+* Logged in users can study flashcards
+* Scores on flashcard tests are calculated and given back to the logged in user
+* Logged in users can state how well they knew the answer and will be given back new tests based on their previous answers
+* Logged in users can see their progress on repeated tests
+* Two meters on the side will show the user how well they are doing on the tests
 
-5. Search Classes and Creators (10/19/2020, 1 day)
-Users can search for other users through the creator directory. Will make link for this more clear than on current site.
-Users can find specific classes by using the all certified classes button on the homepage.
+5. Dashboard and Profile (10/20/2020, 1 day)
+* Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
 
-6. Homepage Links (10/20/2020, 1 day)
-Users can navigate homepage navigation menu.
-Important links at the bottom of the homepage, such as pricing, about us, contact all properly map to the correct locations.
+6. Search Classes and Creators (10/21/2020, 1 day)
+* Users can search for other users through the creator directory. Will make link for this more clear than on current site.
+* Users can find specific classes by using the all certified classes button on the homepage.
 
-7. Production README (10/21/2020, 0.5 days)
+7. Production README (10/22/2020, 0.5 days)
