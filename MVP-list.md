@@ -1,20 +1,24 @@
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+BrainScape is an online repository of flashcards that users can make and publicly share with other users. These flashcards can be found and are organized by categories.
 
-1. Hosting on Heroku (04/03/2018)
-2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+1. Hosting on Heroku (10/13/2020)
+
+2. New account creation, login, and guest/demo login (10/15/2020, 2 days)
 Users can sign up, sign in, log out
+Users can sign up for the free or paid service
 Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
-3. Chirps (04/06/2018, 2 days)
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
+Users can't use certain features without logging in (creating flashcards, studying flashcards)
+
+3. Flashcards (10/17/2018, 2 days)
+Logged in users can create flashcards
+Users can search flashcards and find lists of them
+Users can see other users who are using lists of flashcards
+Logged in users can study flashcards
+
+4. Dashboard and Profile (10/18/2020, 1 day)
+Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
+
+5. Search Classes and Creators (10/19/2020, 1 day)
+Users can search for other users through the creator directory
+Users can find specific classes by using the all certified classes button on the homepage.
+
+6. Production README (10/20/2018, 0.5 days)
