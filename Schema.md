@@ -16,23 +16,13 @@
 | school name         | string    |                           |
 | company name        | string    |                           |
 
-# Decklist
-
-| column name | date type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| creator_name       | string    | not null              |
-| creator_id  | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
 
 # Deck
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary_key |
-| decklist_id  | integer   | not null, foreign_key |
+|creator_id    | integer   | not null, foreign_key |
 | title        | string    | not null              |
 | creator_name | string    | not null              |
 | created_at   | datetime  | not null              |
