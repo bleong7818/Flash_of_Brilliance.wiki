@@ -22,6 +22,7 @@ Users
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
+| creator_name       | string    | not null              |
 | creator_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
