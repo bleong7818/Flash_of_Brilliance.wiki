@@ -1,4 +1,4 @@
-Users
+#Users
 
 | Column Name         | Data Type | Details                   |
 |---------------------|-----------|---------------------------|
@@ -16,7 +16,7 @@ Users
 | school name         | string    |                           |
 | company name        | string    |                           |
 
-# Deck_List
+# Decklist
 
 | column name | date type | details               |
 |-------------|-----------|-----------------------|
