@@ -15,4 +15,3 @@ Users
 | location            | string    |                           |
 | school name         | string    |                           |
 | company name        | string    |                           |
-
