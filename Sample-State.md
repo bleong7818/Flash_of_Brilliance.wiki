@@ -85,8 +85,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    flashcardForm: ["Front and back of card have to be filled"],
+    login: ["Incorrect email/password combination"],
+    flashcardForm: ["Front and back of flashcard have to be filled"],
   },
   session: { currentUserId: 33 }
 }
