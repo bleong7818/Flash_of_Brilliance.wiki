@@ -3,30 +3,30 @@ BrainScape is an online repository of flashcards that users can make and publicl
 1. Hosting on Heroku (10/13/2020)
 
 2. New account creation, login, and guest/demo login (10/15/2020, 2 days)
-* Users can sign up, sign in, log out
-* Users can sign up for the free or paid service
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating flashcards, studying flashcards)
+ 1. Users can sign up, sign in, log out
+ 2. Users can sign up for the free or paid service
+ 3. Users can use a demo login to try the site
+ 4. Users can't use certain features without logging in (creating flashcards, studying flashcards)
 
 3. Flashcards (10/17/2018, 2 days)
-* Logged in users can create, read, update, and delete flashcards
-* Logged in users can create, read, update, and delete flashcard decks
-* Users can search flashcard subjects and find decks of flashcards
-* Users can see other users who are using lists of flashcards
-* Logged in users can study flashcards
+ 1. Logged in users can create, read, update, and delete flashcards
+ 2. Logged in users can create, read, update, and delete flashcard decks
+ 3. Users can search flashcard subjects and find decks of flashcards
+ 4. Users can see other users who are using lists of flashcards
+ 5. Logged in users can study flashcards
 
 4. Studying Flashcards (10/19/2018, 2 days)
-* Logged in users can study flashcards
-* Scores on flashcard tests are calculated and given back to the logged in user
-* Logged in users can state how well they knew the answer and will be given back new tests based on their previous answers
-* Logged in users can see their progress on repeated tests
-* Two meters on the side will show the user how well they are doing on the tests
+ 1. Logged in users can study flashcards
+ 2. Scores on flashcard tests are calculated and given back to the logged in user
+ 3. Logged in users can state how well they knew the answer and will be given back new tests based on their previous answers
+ 4. Logged in users can see their progress on repeated tests
+ 5. Two meters on the side will show the user how well they are doing on the tests
 
 5. Dashboard and Profile (10/20/2020, 1 day)
-* Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
+ 1. Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
 
 6. Search Classes and Creators (10/21/2020, 1 day)
-* Users can search for other users through the creator directory. Will make link for this more clear than on current site.
-* Users can find specific classes by using the all certified classes button on the homepage.
+ 1. Users can search for other users through the creator directory. Will make link for this more clear than on current site.
+ 2. Users can find specific classes by using the all certified classes button on the homepage.
 
 7. Production README (10/22/2020, 0.5 days)
