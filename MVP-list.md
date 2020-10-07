@@ -12,8 +12,9 @@ BrainScape is an online repository of flashcards that users can make and publicl
  *  Logged in users can create, read, update, and delete flashcards
  *  Logged in users can create, read, update, and delete flashcard decks
  *  Users can search flashcard subjects and find decks of flashcards
+ *  Non-logged in Users cannot look at individual cards and/or study them. They can look at the cards altogether in the deck.
  *  Users can see other users who are using lists of flashcards
- *  Logged in users can study flashcards
+
 
 4. Studying Flashcards (10/19/2018, 2 days)
  *  Logged in users can study flashcards
@@ -25,8 +26,10 @@ BrainScape is an online repository of flashcards that users can make and publicl
 5. Dashboard and Profile (10/20/2020, 1 day)
  *  Users have a public dashboard that contains info on the classes they are taking, the number of cards they have studied, the number of card decks they have created, the classes they have created, and profile information such as date of birth, location, and when they started using BrainScape.
 
-6. Search Classes and Creators (10/21/2020, 1 day)
+6. Search Flashcards, Classes, and Creators (10/21/2020, 1 day)
  *  Users can search for other users through the creator directory. Will make link for this more clear than on current site.
  *  Users can find specific classes by using the all certified classes button on the homepage.
+ *  Users can search flashcard subjects and find decks of flashcards
+ *  Users can see other users who are using lists of flashcards
 
 7. Production README (10/22/2020, 0.5 days)
