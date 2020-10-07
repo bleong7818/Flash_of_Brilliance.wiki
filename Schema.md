@@ -35,3 +35,19 @@
 | back_side   | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+# card_user
+
+| column_name | data type | details               |
+|-------------|-----------|-----------------------|
+| card_user_id   | integer   | not null, |
+| deck_id     | integer   | not null, |
+| card_id  | text      | not null              |
+
+# decks_studied_by_users
+
+| column_name | data type | details               |
+|-------------|-----------|-----------------------|
+| user_id          | integer   | not null, primary_key |
+| deck_id     | integer   | not null, foreign_key |
+
