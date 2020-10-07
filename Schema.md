@@ -4,12 +4,12 @@
 |---------------------|-----------|---------------------------|
 | id                  | integer   | not null, primary key     |
 | email               | string    | not null, indexed, unique |
-| date of birth       | date      |                           |
+| date_of_birth       | date      |                           |
 | password_digest     | string    | not null                  |
 | session_token       | string    | not null, indexed, unique |
 | location            | string    |                           |
-| school name         | string    |                           |
-| company name        | string    |                           |
+| school_name         | string    |                           |
+| company_name        | string    |                           |
 
 
 
@@ -18,7 +18,7 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary_key |
-|creator_id    | integer   | not null, foreign_key |
+| creator_id    | integer   | not null, foreign_key |
 | title        | string    | not null              |
 | creator_name | string    | not null              |
 | created_at   | datetime  | not null              |
