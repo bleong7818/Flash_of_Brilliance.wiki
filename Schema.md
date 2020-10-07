@@ -41,7 +41,6 @@
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
 | card_user_id   | integer   | not null |
-| deck_id     | integer   | not null |
 | card_id  | text      | not null              |
 
 # decks_studied_by_users
