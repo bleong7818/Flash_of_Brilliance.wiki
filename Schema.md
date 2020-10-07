@@ -47,6 +47,6 @@
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
-| user_id          | integer   | not null, primary_key |
-| deck_id     | integer   | not null, foreign_key |
+| user_id          | integer   | not null |
+| deck_id     | integer   | not null |
 
