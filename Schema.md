@@ -42,6 +42,7 @@
 |-------------|-----------|-----------------------|
 | card_user_id   | integer   | not null |
 | card_id  | text      | not null              |
+| score  | integer      | not null              |
 
 # decks_studied_by_users
 
