@@ -7,24 +7,18 @@
         deck_id: 1,
         front_side: "story",
         back_side: "an account of imaginary or real people and events told for entertainment",
-        created_at: Tue Mar 24 2020 17:15:07 GMT-0700 (Pacific Daylight Time),
-        updated_at: Tue Mar 24 2020 17:15:07 GMT-0700 (Pacific Daylight Time)
       },
       2: {
         id: 2,
         deck_id: 1,
         front_side: "author",
         back_side: "a writer of a book, article, or report",
-        created_at: Tue Mar 24 2020 17:20:12 GMT-0700 (Pacific Daylight Time),
-        updated_at: Thu Mar 26 2020 09:18:24 GMT-0700 (Pacific Daylight Time)
       },
       3: {
         id: 3,
         deck_id: 2,
         front_side: "business",
         back_side: "a usually commercial or mercantile activity engaged in as a means of livelihood",
-        created_at: Tue May 18 2020 20:20:12 GMT-0700 (Pacific Daylight Time),
-        updated_at: Tue Mar 18 2020 20:20:12 GMT-0700 (Pacific Daylight Time)
       }
     },
     decks: {
@@ -48,7 +42,7 @@
         date_of_birth: 11/22/98,
         location: San Francisco,   
         school_name: Villanova University,
-        company_name: Google,
+        company_name: Google
       },
       25: {
         id: 25,
