@@ -33,6 +33,7 @@
 | deck_id     | integer   | not null, foreign_key |
 | front_side  | text      | not null              |
 | back_side   | text      | not null              |
+| back_side   | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
