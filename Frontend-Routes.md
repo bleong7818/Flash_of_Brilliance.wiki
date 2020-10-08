@@ -16,19 +16,19 @@
   • DecksIndex
     ○ DecksIndexItem
 
-*/dashboard
+* /dashboard
   • userDashboard
 
-*/dashboard/create
+* /dashboard/create
   • createDeck
 
-*/dashboard/deck:id
-  • Deck Component
-  • CardIndex
+* /dashboard/deck:id
+   • Deck Component
+   • CardIndex
 
-*/deck/deck:id/flashcard
-  • Flashcard Component
-  • flashCard
+* /deck/deck:id/flashcard
+   • Flashcard Component
+   • flashCard
 
 * /spaced-repetition
   • Benefit
