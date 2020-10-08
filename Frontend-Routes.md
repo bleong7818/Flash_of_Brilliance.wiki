@@ -2,48 +2,48 @@
   * Main
 
 * /user/user:id
-  • ProfilePage
+  * ProfilePage
 
 * /subjects
-  • SubjectIndex
-    ○ SubjectIndexItem
+  * SubjectIndex
+    * SubjectIndexItem
 
 * /subjects/subject:id
-  • DecksIndex
-    ○ DecksIndexItem
+  * DecksIndex
+    * DecksIndexItem
 
 * /decks/subject:id
-  • DecksIndex
-    ○ DecksIndexItem
+  * DecksIndex
+    * DecksIndexItem
 
 * /dashboard
-  • userDashboard
+  * userDashboard
 
 * /dashboard/create
-  • createDeck
+  * createDeck
 
 * /dashboard/deck:id
-   • Deck Component
-   • CardIndex
+  * Deck Component
+  * CardIndex
 
 * /deck/deck:id/flashcard
-   • Flashcard Component
-   • flashCard
+  * Flashcard Component
+  * flashCard
 
 * /spaced-repetition
-  • Benefit
+  * Benefit
 
 * /about
-  • About
+  * About
 
 * /companies
-  • Companies
+  * Companies
 
 * /teachers
-  • Teachers
+  * Teachers
 
 * /learn
-  • Learn
+  * Learn
 
 
 
