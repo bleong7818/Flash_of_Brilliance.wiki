@@ -1,5 +1,5 @@
 * /
-  ○ Main
+  * Main
 
 * /user/user:id
   • ProfilePage
