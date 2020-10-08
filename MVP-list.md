@@ -12,7 +12,6 @@ BrainScape is an online repository of flashcards that users can make and publicl
  *  Logged in users can create, read, update, and delete their own flashcards
  *  Logged in users can create, read, update, and delete their own flashcard decks
  *  Users cannot update or delete other users' decks and cards
- *  Users can search flashcard subjects and find decks of flashcards
  *  Non-logged in Users cannot look at individual cards and/or study them. They can look at the cards altogether in the deck.
  *  Users can see other users who are using lists of flashcards
 
