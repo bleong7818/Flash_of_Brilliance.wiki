@@ -1,5 +1,5 @@
 ## Users
-* GET /api/users - returns the user's user page, list of classes, and list of decks
+* GET /api/users/:id - returns the user's user page, list of classes, and list of decks
 * POST /api/users - sign up
 
 ## Session
@@ -14,9 +14,8 @@
 * DELETE /api/decks/:id - remove a deck
 
 ## Flashcards
-* GET /api/decks/card - returns relevant card (filtered by data/params)
-* GET /api/decks/card/:id - returns specific card
-* POST /api/decks/card - creates a card
-* PATCH /api/decks/card/:id - edit a card
-* DELETE /api/decks/card/:id - remove a card
+* GET /api/card/:id - returns specific card
+* POST /api/card - creates a card
+* PATCH /api/cards/:id - edit a card
+* DELETE /api/cards/:id - remove a card
 
