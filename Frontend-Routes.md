@@ -29,23 +29,3 @@
 * /deck/deck:id/flashcard
   * Flashcard Component
   * flashCard
-
-* /spaced-repetition
-  * Benefit
-
-* /about
-  * About
-
-* /companies
-  * Companies
-
-* /teachers
-  * Teachers
-
-* /learn
-  * Learn
-
-
-
-
-
